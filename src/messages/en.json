@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "builder": "Prompt Builder",
+    "templates": "Templates",
+    "saved": "Saved Prompts",
+    "help": "Help"
+  },
+  "builder": {
+    "title": "Higsfield AI Prompt Builder",
+    "subtitle": "Build perfect video prompts for Higsfield.ai",
+    "subject": "Subject",
+    "subject_placeholder": "e.g. a woman walking in rain, a spaceship landing...",
+    "style": "Visual Style",
+    "mood": "Mood / Atmosphere",
+    "camera": "Camera Movement",
+    "lighting": "Lighting",
+    "time": "Time of Day",
+    "duration": "Video Pace",
+    "extra": "Extra Details",
+    "extra_placeholder": "Any extra details, colors, textures...",
+    "generate": "Generate Prompt",
+    "ai_suggest": "AI Suggest",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "save": "Save",
+    "saved_msg": "Saved!",
+    "result_title": "Your Prompt",
+    "clear": "Clear All"
+  },
+  "templates": {
+    "title": "Prompt Templates",
+    "subtitle": "Start from a proven template",
+    "use": "Use Template",
+    "categories": {
+      "cinematic": "Cinematic",
+      "nature": "Nature",
+      "urban": "Urban",
+      "fantasy": "Fantasy",
+      "portrait": "Portrait"
+    }
+  },
+  "saved": {
+    "title": "Saved Prompts",
+    "empty": "No saved prompts yet. Build one first!",
+    "delete": "Delete",
+    "copy": "Copy"
+  },
+  "language": "Language"
+}
